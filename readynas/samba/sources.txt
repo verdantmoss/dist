@@ -1,0 +1,19 @@
+Source code for the packages in this folder
+
+They are built with pkgsrc, using the settings and scripts in recipe.tar.gz:
+https://cdn.netbsd.org/pub/pkgsrc/pkgsrc-2026Q3/pkgsrc-2026Q3.tar.xz
+SHA512 9510afa27c450208fa369e2fd0f25c199952cd6e1abfd9737d0fd3f091123a34664e022a53d5ac386a665f34e862a0a8ef72710566f7842f5590e544b803d8ea
+
+Each package's folder in pkgsrc has the patches, the build instructions, and the download address and checksum of the
+original source; "make patch" downloads, checks and patches it. Copies of the original sources are also kept at
+https://cdn.netbsd.org/pub/pkgsrc/distfiles/.
+
+Package, folder in pkgsrc, licence:
+  samba-4.24.7  net/samba4  gnu-gpl-v3
+  py313-dns-2.8.0  net/py-dns  isc
+  py313-iso8601-2.1.0nb2  time/py-iso8601  mit
+  py313-markdown-3.10.3  textproc/py-markdown  modified-bsd
+  talloc-2.5.0  devel/talloc  gnu-gpl-v3 AND gnu-lgpl-v3
+  tdb-1.4.15  databases/tdb  gnu-gpl-v3
+  tevent-0.17.2  devel/tevent  gnu-gpl-v3 AND gnu-lgpl-v3
+  py313-idna-3.19  www/py-idna  modified-bsd
